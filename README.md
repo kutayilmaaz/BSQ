@@ -44,6 +44,10 @@ The solver scans the map from top to bottom and left to right. At each empty cel
 
 The search takes `O(rows × columns)` time and uses `O(columns)` extra space for two rows of dynamic programming values. The program also keeps the input map in memory.
 
+## Tests
+
+Run `make` and then `sh tests/run.sh`. GitHub Actions runs both commands on pushes to `main` and on pull requests.
+
 ## Authors
 
 - [Kutay Yılmaz (@kutayilmaaz)](https://github.com/kutayilmaaz)
